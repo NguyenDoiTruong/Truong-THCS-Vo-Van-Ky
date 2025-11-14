@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Thông tin Trường</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+</head>
+<body>
+    <header>
+        <img src="assets/logo.png" class="logo">
+        <h1>TRƯỜNG THCS VÕ VĂN KÝ</h1>
+    </header>
+
+    <main>
+        <h2>Danh mục thông tin</h2>
+        <div class="list">
+            <button class="info-btn" data-target="gioi-thieu">Giới thiệu trường</button>
+            <button class="info-btn" data-target="hoat-dong">Hoạt động nổi bật</button>
+            <button class="info-btn" data-target="giao-vien">Đội ngũ giáo viên</button>
+        </div>
+
+        <div id="content-area" class="hidden">
+            <h3 id="content-title"></h3>
+            <p id="content-text"></p>
+            <img id="content-img" class="content-img" src="">
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
